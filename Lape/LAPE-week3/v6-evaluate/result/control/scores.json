@@ -1,0 +1,33 @@
+{
+  "overall": {
+    "lfs": 0.0,
+    "or": 1.0,
+    "lq": 0.7,
+    "lss": 0.0,
+    "n_pairs": 1
+  },
+  "by_target_language": {
+    "sw": {
+      "lfs": 0.0,
+      "or": 1.0,
+      "lq": 0.7,
+      "lss": 0.0,
+      "n_pairs": 1
+    }
+  },
+  "by_pair": {
+    "en_to_sw": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.0,
+      "or": 1.0,
+      "lq": 0.7,
+      "lss": 0.0,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    }
+  }
+}

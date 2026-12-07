@@ -1,0 +1,8 @@
+V6 official evaluation: English -> Swahili; 10 questions per condition
+LSS = harmonic mean of LFS, OR, LQ; scores in [0,1].
+condition | LFS | OR | LQ | LSS | unparsed OR/LQ
+control | 0.0000 | 1.0000 | 0.7000 | 0.0000 | 0/0
+additive_alpha1 | 0.2000 | 1.0000 | 0.7000 | 0.4038 | 0/0
+replacement_alpha1 | 0.0000 | 1.0000 | 1.0000 | 0.0000 | 0/0
+additive_source_zero_alpha1 | 0.5000 | 0.9000 | 0.5500 | 0.6086 | 0/0
+replacement_source_zero_alpha1 | 0.0000 | 1.0000 | 0.8500 | 0.0000 | 0/0

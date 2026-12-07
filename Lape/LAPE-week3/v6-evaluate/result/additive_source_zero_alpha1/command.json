@@ -1,0 +1,18 @@
+[
+  "/rds/projects/l/laurefaa-clas-semeval2027/clas-model-venv/bin/python",
+  "-B",
+  "-u",
+  "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/evaluate.py",
+  "--gen-dir",
+  "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/additive_source_zero_alpha1",
+  "--out-dir",
+  "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/Evaluation/v6-eval-63798411-runtime-v6-eval-63798411-KfWUTL/additive_source_zero_alpha1",
+  "--judge-model",
+  "/rds/projects/l/laurefaa-clas-semeval2027/hf-cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "--gpu-memory-utilization",
+  "0.80",
+  "--max-model-len",
+  "8192",
+  "--lid-min-confidence",
+  "0.9"
+]

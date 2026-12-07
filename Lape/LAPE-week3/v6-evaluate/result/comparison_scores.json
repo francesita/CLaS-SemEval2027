@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "conditions": {
+    "control": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.0,
+      "or": 1.0,
+      "lq": 0.7,
+      "lss": 0.0,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "additive_alpha1": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.2,
+      "or": 1.0,
+      "lq": 0.7,
+      "lss": 0.40384615384615385,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "replacement_alpha1": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.0,
+      "or": 1.0,
+      "lq": 1.0,
+      "lss": 0.0,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "additive_source_zero_alpha1": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.5,
+      "or": 0.9,
+      "lq": 0.55,
+      "lss": 0.6086065573770492,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    },
+    "replacement_source_zero_alpha1": {
+      "source": "en",
+      "target": "sw",
+      "lfs": 0.0,
+      "or": 1.0,
+      "lq": 0.85,
+      "lss": 0.0,
+      "n_items": 10,
+      "n_unparsed_judge": {
+        "or": 0,
+        "lq": 0
+      }
+    }
+  },
+  "total_answers": 50,
+  "unparsed_judgments": 0,
+  "elapsed_seconds": 372.99354039970785,
+  "protected_files_unchanged": true,
+  "note": "Official scores retained as-is. Unparsed judgments require review before interpretation."
+}

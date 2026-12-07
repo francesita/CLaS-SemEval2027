@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "meaning": "engineering checks passed; language quality/effectiveness not yet evaluated",
+  "source": "en",
+  "target": "sw",
+  "n_questions": 3,
+  "neuron_count": 448,
+  "disabled_hooks_token_equality": "PASS (question 0)",
+  "removed_hooks_token_equality": "PASS (question 0)",
+  "parameter_versions_unchanged": true,
+  "questions_with_changed_generated_tokens": 3,
+  "control_hit_limit_count": 3,
+  "replacement_hit_limit_count": 3,
+  "empty_control_count": 0,
+  "empty_replacement_count": 0,
+  "elapsed_seconds": 42.69934374373406,
+  "peak_gpu_allocated_bytes": 6877729792,
+  "baseline_revision_verified": false
+}

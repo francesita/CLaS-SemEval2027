@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "meaning": "engineering checks passed; language effectiveness requires evaluation",
+  "source": "en",
+  "target": "sw",
+  "alpha": 1.0,
+  "n_questions": 3,
+  "target_neuron_count": 448,
+  "source_neuron_count": 117,
+  "v3_control_token_equality": "PASS (all three questions)",
+  "v3_replacement_results": "reused from recorded prior run; not regenerated",
+  "conditions": {
+    "additive_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 3,
+      "empty_count": 0
+    },
+    "additive_source_zero_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 3,
+      "empty_count": 0
+    },
+    "replacement_source_zero_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 3,
+      "empty_count": 0
+    }
+  },
+  "parameter_versions_unchanged": true,
+  "elapsed_seconds": 118.89452589675784,
+  "peak_gpu_allocated_bytes": 6877742592,
+  "limitation": "three questions; max_new_tokens=128 retained for v3 comparability"
+}

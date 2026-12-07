@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "source": "https://github.com/RUCAIBox/Language-Specific-Neurons/blob/main/identify.py",
+  "checks": [
+    "float64 entropy against Torch reference formula",
+    "kthvalue threshold",
+    "selected entropy multiset against Torch topk"
+  ],
+  "tie_note": "Identities at an exact cutoff tie may differ from Torch topk; stable flat-index order is used."
+}

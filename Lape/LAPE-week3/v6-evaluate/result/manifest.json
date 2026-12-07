@@ -1,0 +1,37 @@
+{
+  "source": "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg",
+  "official_evaluator": "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/evaluate.py",
+  "protected_file_hashes": {
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/evaluate.py": "7595cb1a57d9f21e4cadc6a36750fcd2eb6644b038cbd3bf14d56cc6b5b26d69",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/clas/languages.py": "269d51177e13579002c35412766ef11ded6ef417c7a3eef81412ee389da061ec",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/clas/io_utils.py": "146a198a6b5f99e0c18347bd6582f3bbac7b89bda7da3e255879499822f88663",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/config.json": "2adfdafc348cc18af8bb4e145e88c3122d088e954da3b668e3011120213d5145",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/summary.json": "b09fadb0a4e2635b2d8b7a5738f7a3ae30d6955c48a60d297d39cb8dcc682ee5",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/input_manifest.json": "c5eb9ee0057d781ec69dcdc4604a1986156e1f755a291ef0512b3e853b3db2db",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/control/en_to_sw.json": "db6fa6fd1ab450b4aaa7ebf5375ee45179f8e9d50d40d621af64bdb7d4ad41f2",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/additive_alpha1/en_to_sw.json": "c2444b26c1b6d701f8c0c746e86f5de94f78c474a6b9fa2aa48354792a07e9c5",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/replacement_alpha1/en_to_sw.json": "7dbad7a1be5aee2e0dd5e9692d5c9ca5169556aabb1e5428832e2a127c0819a5",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/additive_source_zero_alpha1/en_to_sw.json": "d95c31172a4abd63f2bacc7682d68203a6f726900d460124ba5966ac802b7266",
+    "/rds/projects/l/laurefaa-clas-semeval2027/CLaS-SemEval-2027/LAPE实验/04_Steering干预/steering-noprompt-v6-63789599-runtime-steering-noprompt-v6-63789599-WCiwwg/replacement_source_zero_alpha1/en_to_sw.json": "010097bc491f02170c99b69d8fb9986f3b0db3ffc6d4302d6f8a3480bcc594f3"
+  },
+  "judge_snapshot": "/rds/projects/l/laurefaa-clas-semeval2027/hf-cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "lid_snapshot": "/rds/projects/l/laurefaa-clas-semeval2027/hf-cache/hub/models--facebook--fasttext-language-identification/snapshots/3af127d4124fc58b75666f3594bb5143b9757e78",
+  "lid_model_sha256": "8ded5749a2ad79ae9ab7c9190c7c8b97ff20d54ad8b9527ffa50107238fc7f6a",
+  "versions": {
+    "torch": "2.7.1",
+    "transformers": "4.57.6",
+    "vllm": "0.10.1",
+    "fasttext-wheel": "0.9.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "settings": {
+    "lid_min_confidence": 0.9,
+    "judge_thinking": false,
+    "max_model_len": 8192,
+    "gpu_memory_utilization": 0.8,
+    "judge_max_tokens": 512,
+    "judge_seed": 0,
+    "judge_temperature": 0
+  },
+  "scope": "official evaluation of ten validation questions in one pair, not competition test score"
+}

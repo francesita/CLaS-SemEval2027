@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "signature": {
+    "language": "es",
+    "snapshot": "/rds/projects/l/laurefaa-clas-semeval2027/hf-cache/hub/models--CohereLabs--tiny-aya-global/snapshots/4694bd755a1e47bc65376ea9bc8d822d6911f4c1",
+    "snapshot_config_sha256": "458a9265b6a96e5ad4bbe1857716bd69e434f062f8b32fae48f5f06197d26384",
+    "data_sha256": "4015e4706b479b0069655d86a5eb945f643abe431bfba7b4a1eab48e46cdcd8e",
+    "manifest_sha256": "af83d1e2cc5459cb40f77a0256d0dc839e822892f88424d9fa3ac0865f579e3c",
+    "script_sha256": "8f4de4d63baad357c63938d6c262f242f5a8772417f44b97c99c22f2bff492ca",
+    "versions": {
+      "torch": "2.7.1",
+      "transformers": "4.57.6"
+    },
+    "max_sequence_tokens": 2048,
+    "truncation": false,
+    "batch_size": 1,
+    "dtype": "bfloat16",
+    "attention": "eager",
+    "use_cache": false,
+    "activation": "SiLU(gate_proj(x)) before multiplication with up_proj(x)",
+    "token_policy": "exclude special tokens; raw text, no chat template",
+    "mean_policy": "all eligible tokens, including non-positive activations"
+  },
+  "language": "es",
+  "n_texts": 2009,
+  "eligible_token_count": 69393,
+  "min_sequence_length": 8,
+  "max_sequence_length": 106,
+  "n_truncated_texts": 0,
+  "statistics_shape": [
+    36,
+    11008
+  ],
+  "hook_output_check": {
+    "sample_index": 0,
+    "max_abs_difference": 0.0,
+    "comparison": "last_hidden_state, exact equality"
+  },
+  "saved_tensor_roundtrip": "PASS",
+  "stats_sha256": "c093a55e1c2eb760e4953075b0efc8ecb3b54de6f85a6027341b3ef663621ce8",
+  "baseline_revision_verified": false,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "peak_gpu_allocated_bytes": 6846520320,
+  "elapsed_seconds_this_attempt": 85.78765128413215,
+  "scope": "FLORES Plus dev+devtest activation statistics; no LAPE entropy/steering yet"
+}

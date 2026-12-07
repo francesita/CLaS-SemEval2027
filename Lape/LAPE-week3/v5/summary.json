@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "meaning": "engineering checks passed; language effectiveness requires evaluation",
+  "source": "en",
+  "target": "sw",
+  "alpha": 1.0,
+  "n_questions": 3,
+  "target_neuron_count": 448,
+  "source_neuron_count": 117,
+  "v3_prefix_checks": {
+    "control": [
+      true,
+      true,
+      true
+    ],
+    "replacement_alpha1": [
+      true,
+      true,
+      true
+    ]
+  },
+  "all_five_conditions_freshly_generated": true,
+  "max_new_tokens": 1024,
+  "n_main_answers": 15,
+  "conditions": {
+    "control": {
+      "hit_limit_count": 1,
+      "eos_count": 2,
+      "empty_count": 0
+    },
+    "additive_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 0,
+      "eos_count": 3,
+      "empty_count": 0
+    },
+    "replacement_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 0,
+      "eos_count": 3,
+      "empty_count": 0
+    },
+    "additive_source_zero_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 1,
+      "eos_count": 2,
+      "empty_count": 0
+    },
+    "replacement_source_zero_alpha1": {
+      "disabled_hook_check": "PASS (question 0)",
+      "removed_hook_check": "PASS (question 0)",
+      "changed_answers": 3,
+      "hit_limit_count": 0,
+      "eos_count": 3,
+      "empty_count": 0
+    }
+  },
+  "parameter_versions_unchanged": true,
+  "elapsed_seconds": 940.29242241662,
+  "peak_gpu_allocated_bytes": 7182162432,
+  "limitation": "three questions only; EOS does not establish semantic completeness; token-cap hits remain truncated"
+}
