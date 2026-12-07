@@ -3,6 +3,7 @@
 ## Files and Directories
 
 | Directory | Files and contents |
+|---|---|
 | `activation_extraction/` | `extract_full_v1.py` computes multilingual neuron activation statistics; `full_v1.sbatch` configures a GPU job; `submit_full_v1.sh` submits the language-specific extraction jobs. |
 | `activation_extraction/result/<language>/` | `activation_stats.pt` stores activation counts, sums, probabilities, and means; `input_inventory.json` records input coverage and token counts; `summary.json` records extraction settings and validation results. Each language has its own directory. |
 | `lape_identification/` | `compute_lape_v1.py` computes LAPE and selects language-specific neurons; `lape_v1.sbatch` submits the calculation job. |
